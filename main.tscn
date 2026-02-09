@@ -1,3 +1,15 @@
 [gd_scene format=3 uid="uid://bjbeksmoyx02d"]
 
+[ext_resource type="PackedScene" uid="uid://dt8nse1ija821" path="res://components/label_sprite.tscn" id="1_ig7tw"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0xm2m"]
+
 [node name="Main" type="Node2D" unique_id=1000827768]
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=1627896544]
+metadata/_edit_group_ = true
+
+[node name="Shape" type="CollisionShape2D" parent="Player" unique_id=443015898]
+shape = SubResource("CircleShape2D_0xm2m")
+
+[node name="LabelSprite" parent="Player" unique_id=1945128377 instance=ExtResource("1_ig7tw")]

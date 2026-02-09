@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dt8nse1ija821"]
+
+[ext_resource type="Script" uid="uid://cmj404fja8yb5" path="res://scripts/label_sprite.gd" id="1_58mtx"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_h2yge"]
+
+[node name="LabelSprite" type="Label" unique_id=1945128377]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -12.5
+offset_right = 20.0
+offset_bottom = 10.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "🎻"
+label_settings = SubResource("LabelSettings_h2yge")
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("1_58mtx")
+metadata/_edit_use_anchors_ = true
